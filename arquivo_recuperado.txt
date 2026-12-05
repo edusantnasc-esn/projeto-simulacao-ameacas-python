@@ -1,0 +1,10 @@
+PROJETO DE SIMULACAO DE RANSOMWARE
+
+Este e um arquivo ficticio utilizado exclusivamente
+para testes educacionais de criptografia e descriptografia.
+
+Nenhum arquivo pessoal ou do sistema operacional
+sera utilizado nesta atividade.
+
+Objetivo: demonstrar como funciona a protecao
+de arquivos por meio de criptografia.
